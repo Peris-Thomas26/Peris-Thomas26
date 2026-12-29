@@ -10,6 +10,7 @@
 
 **E-mail:** ptlyimo@connect.ust.hk
 **LinkedIn:** https://www.linkedin.com/in/peris-lyimo-042a33289/
+**Portfolio:** https://peris-thomas26.github.io/
 
 ---
 
